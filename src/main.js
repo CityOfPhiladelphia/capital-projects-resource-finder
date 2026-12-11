@@ -55,6 +55,8 @@ const $config = {
     category: 'rf-oia',
   },
   // printView: false,
+  // pinboard sends this with its AIS address searches on the gateway
+  gatewayClientId: import.meta.env.VITE_GATEWAY_CLIENT_ID,
   allowZipcodeSearch: true,
   allowPrint: true,
   hidePrintInCards: true, // pinboard will show additional print/share in cards if not hidden
@@ -67,6 +69,7 @@ const $config = {
       'keyword',
     ],
     searchDistance: 3,
+    addressSuggestions: true,
     fuseThreshold: 0.3,
     fuseDistance: 500,
   },
